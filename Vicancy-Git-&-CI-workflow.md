@@ -1,6 +1,3 @@
-Vicancy Git & CI workflow
-=========================
-
 Repository layout
 -----------------
 
