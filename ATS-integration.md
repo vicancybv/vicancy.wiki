@@ -17,7 +17,7 @@ When the job gets published to job site, we need to show the video on the job pa
 #### "Add Video" button
 
 Add the "add video" handling code to the link or a button:
-```
+```html
 <a href='#' onclick='vicancy.order_video({...});return false;'>Add Video</a>
 ```
 
@@ -33,19 +33,19 @@ Add the "add video" handling code to the link or a button:
 * _jobBody_ - The contents of the job post
 
 **Example:**
-```
+```html
 <a href='#' onclick='vicancy.order_video({ apiToken: "dhjj46d12hbczhtSna", clientId: "100313", clientName: "Rabobank", clientEmail: "rabobank@example.com", clientLanguage: "nl", clientLogo: "http://www.rabobank.com/logo.jpg", jobId: "100076271", jobTitle: "Senior Manager", jobBody: "Senior Manager wanted!\nLooking for senior manager" }); return false;'>Add Video</a>
 ``` 
 
 Add the following `<script>` tag before the closing `</body>` tag:
-```
+```html
 <script async src="//vicancy.herokuapp.com/assets/widget-api.js" type="text/javascript"></script>
 ```
 
 #### Embed code
 
-Add the following code in the place of where you want your video to be:
-```
+Add the following code in the place of where you want your video to be inserted:
+```html
 <div data-vicancy-mode="embed_video" data-vicancy-api-token="xxx" data-vicancy-client-id="xxx" data-vicancy-job-id="xxx"></div>
 ```
 
@@ -56,7 +56,7 @@ Add the following code in the place of where you want your video to be:
 * _data-vicancy-job-id_ - your internal job id for this client
 
 Add the following `<script>` tag before the closing `</body>` tag:
-```
+```html
 <script async src="//vicancy.herokuapp.com/assets/widget-api.js" type="text/javascript"></script>
 ```
 
