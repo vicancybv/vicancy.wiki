@@ -16,6 +16,32 @@ When the job gets published to job site, we need to show the video on the job pa
 
 #### "Add Video" button
 
+Add the "add video" handling code to the link or a button:
+```
+<a href='#' onclick='vicancy.order_video({...});return false;'>Add Video</a>
+```
+
+**Params:**
+* _apiToken_ - Your api token (can be found on your reseller's page)
+* _clientId_ - The unique identifier that a client has in your database. This could be a number, or a slug. This identifier should not change.
+* _clientName_ - Client's name
+* _clientEmail_ - The email that is used to reach the client. Used to notify the client that the video is ready, answer support requests, etc.
+* _clientLanguage_ - (optional) Client's language. Can be either 'en' or 'nl'. Other values default to 'en'
+* _clientLogo_ - (optional) Link to client's logo
+* _jobId_ - The unique identifier that a job post has in your database. 
+* _jobTitle_ - The job post title (or the vacancy's position)
+* _jobBody_ - The contents of the job post
+
+**Example:**
+```
+<a href='#' onclick='vicancy.order_video({ apiToken: "dhjj46d12hbczhtSna", clientId: "100313", clientName: "Rabobank", clientEmail: "rabobank@example.com", clientLanguage: "nl", clientLogo: "http://www.rabobank.com/logo.jpg", jobId: "100076271", jobTitle: "Senior Manager", jobBody: "Senior Manager wanted!\nLooking for senior manager" }); return false;'>Add Video</a>
+``` 
+
+Add the following `<script>` tag before the closing `</body>` tag:
+```
+<script async src="//vicancy.herokuapp.com/assets/widget-api.js" type="text/javascript"></script>
+```
+
 #### Embed code
 
 Add the following code in the place of where you want your video to be:
@@ -29,7 +55,7 @@ Add the following code in the place of where you want your video to be:
 * _data-vicancy-client-id_ - your internal client id (it shouldn't change for that particular client)
 * _data-vicancy-job-id_ - your internal job id for this client
 
-And the following `<script>` tag before the closing `</body>` tag:
+Add the following `<script>` tag before the closing `</body>` tag:
 ```
 <script async src="//vicancy.herokuapp.com/assets/widget-api.js" type="text/javascript"></script>
 ```
