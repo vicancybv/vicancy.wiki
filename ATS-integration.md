@@ -66,6 +66,37 @@ Add the following `<script>` tag before the closing `</body>` tag:
 <script async src="//vicancy.herokuapp.com/assets/widget-api.js" type="text/javascript"></script>
 ```
 
+
+#### Thumbnails (basic mode)
+
+Just construct the following url to access vicancy video thumbnail:
+```html
+http://res.cloudinary.com/vicancy/video/<api_token>/<client_id>/<job_id>/thumbnail.jpg
+```
+
+**Params:**
+* _api-token_ - your api token (can be found on your reseller's page)
+* _client-id_ - your internal client id (it shouldn't change for that particular client)
+* _job-id_ - your internal job id for this client
+
+**Example:**
+
+Constructed url:
+```html
+http://res.cloudinary.com/vicancy/video/dhjj46d12hbczhtSna/100313/100076271/thumbnail.jpg
+``` 
+
+If you list thumbnails in a jib listing, you might want to hide images if no thumbnail exists. For that, use this simple JavaScript code with <img> tag:
+```html
+<img src="...thumbnail.jpg..." onerror="this.style.display='none';" />
+```
+
+If you want to hide the image, but do not want to reflow the page (to leave place occupied by the image empty), use this code:
+```html
+<img src="...thumbnail.jpg..." onerror="this.style.visibility='hidden';" />
+```
+
+ 
  
 
 
