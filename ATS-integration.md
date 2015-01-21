@@ -40,7 +40,7 @@ Add the "add video" handling code to the link or a button:
 
 **Example:**
 ```html
-<a href='#' onclick='vicancy.order_video({ apiToken: "dhjj46d12hbczhtSna", clientId: "100313", clientName: "Rabobank", clientEmail: "rabobank@example.com", clientLanguage: "nl", clientLogo: "http://www.rabobank.com/logo.jpg", jobId: "100076271", jobUrl: "", jobTitle: "Senior Manager", jobBody: "Senior Manager wanted!\nLooking for senior manager" }); return false;'>Add Video</a>
+<a href='#' onclick='vicancy.order_video({ apiToken: "dhjj46d12hbczhtSna", clientId: "100313", clientName: "Rabobank", clientEmail: "rabobank@example.com", clientLanguage: "nl", clientLogo: "http://www.rabobank.com/logo.jpg", jobId: "100076271", jobUrl: "https://rabobank.heeft-vacatures.nl/Senior_Manager", jobTitle: "Senior Manager", jobBody: "Senior Manager wanted!\nLooking for senior manager" }); return false;'>Add Video</a>
 ``` 
 
 Add the following `<script>` tag before the closing `</body>` tag:
@@ -86,7 +86,7 @@ Constructed url:
 http://res.cloudinary.com/vicancy/video/dhjj46d12hbczhtSna/100313/100076271/thumbnail.jpg
 ``` 
 
-If you list thumbnails in a jib listing, you might want to hide images if no thumbnail exists. For that, use this simple JavaScript code with <img> tag:
+If you list thumbnails in a job listing, you might want to hide images if no thumbnail exists. For that, use this simple JavaScript code with <img> tag:
 ```html
 <img src="...thumbnail.jpg..." onerror="this.style.display='none';" />
 ```
