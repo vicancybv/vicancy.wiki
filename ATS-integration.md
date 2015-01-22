@@ -1,4 +1,4 @@
-## Basic job publishing workflow and integration points
+## ATS job publishing workflow and integration
 
 1. User writes job posting
 2. User publishes job posting **(integration - "Add Video" button)**
