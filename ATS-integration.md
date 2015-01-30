@@ -71,7 +71,7 @@ Add the following `<script>` tag before the closing `</body>` tag:
 
 Just construct the following url to access vicancy video thumbnail:
 ```html
-http://res.cloudinary.com/vicancy/image/upload/public/<api_slug>/client/<client_id>/job/<job_id>/thumbnail
+http://res.cloudinary.com/vicancy/image/upload/public/<api_slug>/client/<client_id>/job/<job_id>/thumbnail.jpg
 ```
 
 **Params:**
@@ -83,17 +83,17 @@ http://res.cloudinary.com/vicancy/image/upload/public/<api_slug>/client/<client_
 
 Constructed url:
 ```html
-http://res.cloudinary.com/vicancy/image/upload/public/dhjj46d12hbczhtsna/client/100313/job/100076271/thumbnail
+http://res.cloudinary.com/vicancy/image/upload/public/dhjj46d12hbczhtsna/client/100313/job/100076271/thumbnail.jpg
 ``` 
 
 If you list thumbnails in a job listing, you might want to hide images if no thumbnail exists. For that, use this simple JavaScript code with <img> tag:
 ```html
-<img src="http://.../thumbnail" onerror="this.style.display='none';" />
+<img src="http://.../thumbnail.jpg" onerror="this.style.display='none';" />
 ```
 
 If you want to hide the image, but do not want to reflow the page (to leave place occupied by the image empty), use this code:
 ```html
-<img src="http://.../thumbnail" onerror="this.style.visibility='hidden';" />
+<img src="http://.../thumbnail.jpg" onerror="this.style.visibility='hidden';" />
 ```
 
  
