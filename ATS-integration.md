@@ -71,11 +71,11 @@ Add the following `<script>` tag before the closing `</body>` tag:
 
 Just construct the following url to access vicancy video thumbnail:
 ```html
-http://res.cloudinary.com/vicancy/video/<api_token>/<client_id>/<job_id>/thumbnail.jpg
+http://res.cloudinary.com/vicancy/image/upload/public/<api_slug>/client/<client_id>/job/<job_id>/thumbnail
 ```
 
 **Params:**
-* _api-token_ - your api token (can be found on your reseller's page)
+* _api-slug_ - your api slug (can be found on your reseller's page)
 * _client-id_ - your internal client id (it shouldn't change for that particular client)
 * _job-id_ - your internal job id for this client
 
@@ -83,20 +83,19 @@ http://res.cloudinary.com/vicancy/video/<api_token>/<client_id>/<job_id>/thumbna
 
 Constructed url:
 ```html
-http://res.cloudinary.com/vicancy/video/dhjj46d12hbczhtSna/100313/100076271/thumbnail.jpg
+http://res.cloudinary.com/vicancy/image/upload/public/dhjj46d12hbczhtsna/client/100313/job/100076271/thumbnail
 ``` 
 
 If you list thumbnails in a job listing, you might want to hide images if no thumbnail exists. For that, use this simple JavaScript code with <img> tag:
 ```html
-<img src="...thumbnail.jpg..." onerror="this.style.display='none';" />
+<img src="http://.../thumbnail" onerror="this.style.display='none';" />
 ```
 
 If you want to hide the image, but do not want to reflow the page (to leave place occupied by the image empty), use this code:
 ```html
-<img src="...thumbnail.jpg..." onerror="this.style.visibility='hidden';" />
+<img src="http://.../thumbnail" onerror="this.style.visibility='hidden';" />
 ```
 
- 
  
 
 
