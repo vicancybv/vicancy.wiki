@@ -63,7 +63,7 @@ Add the following code in the place of where you want your video to be inserted:
 
 Add the following `<script>` tag before the closing `</body>` tag:
 ```html
-<script async src="//vicancy.herokuapp.com/assets/widget-api.js" type="text/javascript"></script>
+<script async src="//vicancy.herokuapp.com/assets/embed-api.js" type="text/javascript"></script>
 ```
 
 
